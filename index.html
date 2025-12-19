@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <title>leccion</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<script text="text/javascript">
+    let a = String(prompt("ingrese su nombre de usuario"));
+    let b = new Date(prompt("ingrese su fecha de nacimiento (Año/Mes/Dia)"));
+    let c = String(prompt("ingrese su tipo de sangre"));
+    let d = Number(prompt("ingrese su altura (Pulgadas)"));
+    let e = Number(prompt("ingrese su peso (Kilogramos)"));
+    let f = String(prompt("ingrese su genero (masculino/femenino)"));
+    let hoy = new Date();
+
+    let ab = d * 2.54;
+    let zx = e * 2.2;
+    zx = zx.toFixed(2);
+    ab = ab.toFixed(2);
+    let jk = hoy.getFullYear() - b.getFullYear();
+    f = f.toLowerCase().trim();
+
+    if ( f == 'masculino') {
+        document.write('♀♀♀♀♀♀♀♀♀♀♀<br>');
+    }
+    else {
+        document.write('♂♂♂♂♂♂♂♂♂♂♂<br>');
+    }
+
+    document.write('------------------------------<br>');
+    document.write("Hola, bienvenido " + a + ", tu tipo de sangre es " + c + ", mides " +ab+ " cm, <br> pesas " +zx+ " libras y actualemnte tienes " +jk+ " años de edad <br>");
+    document.write('------------------------------<br>');
+</script>
+</body>
+</html>
